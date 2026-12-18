@@ -1,0 +1,2 @@
+1012|madhuri|btech cse|67|98|87|95|79
+1234|rahul|btech ece|98|89|96|95|93
